@@ -1,2 +1,3 @@
-# Sler-office-simulater
-Browser-based Sler office simulator
+# 株式会社システム開発
+
+174名の社員AIが9〜13階で働くSIer会社シミュレーション。経営、採用、障害、テスト品質まで回る。
